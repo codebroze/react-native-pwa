@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "react-native-pwa",
+    "slug": "react-native-pwa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "static",
+      "lang": "en",
+      "shortName": "RN PWA",
+      "description": "React Native PWA with Content Versioning",
+      "themeColor": "#4630EB",
+      "backgroundColor": "#ffffff",
+      "startUrl": ".",
+      "display": "standalone",
+      "orientation": "portrait",
+      "scope": "/",
+      "crossorigin": "anonymous",
+      "serviceWorker": {
+        "src": "/sw.js"
+      },
+      "relatedApplications": [],
+      "preferRelatedApplications": false
+    }
+  }
+}
